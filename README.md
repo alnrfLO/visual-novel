@@ -1,7 +1,6 @@
 # Visual Novel
 
-> 🚧 **Projet en cours de développement.**
-> Le jeu n'existe pour l'instant qu'en version locale : le code sera publié sur ce dépôt quand il sera prêt.
+> **Statut :** en cours de développement, le code sera publié sur ce dépôt à la première version jouable.
 
 Visual novel développé avec Ren'Py, avec un menu principal et un système de dialogue. Un projet pour découvrir la création de jeux narratifs.
 
